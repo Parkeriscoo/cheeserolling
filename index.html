@@ -84,7 +84,6 @@
 
       const PART_FILES = [
         { base: "Build/CheeseRollingWeb.data", label: "CheeseRolling.data" },
-        { base: "Build/CheeseRollingWeb.wasm", label: "CheeseRolling.wasm" },
       ];
 
       const assembledBlobs = {};
@@ -232,9 +231,6 @@
             assembledBlobs["Build/CheeseRollingWeb.data"] ||
             buildUrl + "/CheeseRollingWeb.data",
           frameworkUrl: buildUrl + "/CheeseRollingWeb.framework.js",
-          codeUrl:
-            assembledBlobs["Build/CheeseRollingWeb.wasm"] ||
-            buildUrl + "/CheeseRollingWeb.wasm",
           streamingAssetsUrl: "StreamingAssets",
           companyName: "The Interviewed",
           productName: "CheeseRolling",
